@@ -3,7 +3,7 @@
 
 topic - /copters/<copter_id>/name
 
-1) /copters/1/velocity - ### geometry_msgs/Twist
+1) /copters/1/velocity -  geometry_msgs/Twist
 
 			geometry_msgs/Twist
 				geometry_msgs/Vector3 linear
@@ -14,7 +14,7 @@ topic - /copters/<copter_id>/name
 				  float64 x
 				  float64 y
  				  float64 z
-2) /copters/1/position - ### geometry_msgs/Pose
+2) /copters/1/position -  geometry_msgs/Pose
 
                          geometry_msgs/Pose     
 				geometry_msgs/Point position
@@ -26,7 +26,8 @@ topic - /copters/<copter_id>/name
 				  float64 y
 				  float64 z
 				  float64 w
-###  geometry_msgs/PoseStamped
+
+geometry_msgs/PoseStamped
 
 std_msgs/Header header
   uint32 seq
@@ -43,7 +44,7 @@ geometry_msgs/Pose pose
     float64 z
     float64 w
 
-### geometry_msgs/PointStamped
+geometry_msgs/PointStamped
 
 std_msgs/Header header
   uint32 seq
