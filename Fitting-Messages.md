@@ -14,22 +14,16 @@ topic - /copters/<copter_id>/<name>
 				  float64 x
 				  float64 y
  				  float64 z
-
-
 2) /copters/1/position - geometry_msgs/Pose
-								geometry_msgs/Point position
- 							 	  float64 x
-								  float64 y
-								  float64 z
-								geometry_msgs/Quaternion orientation
-								  float64 x
-								  float64 y
-								  float64 z
-								  float64 w
-
-
-						- geometry_msgs/Pose
-
+				geometry_msgs/Point position
+ 			 	  float64 x
+				  float64 y
+			          float64 z
+				geometry_msgs/Quaternion orientation
+				  float64 x
+				  float64 y
+				  float64 z
+				  float64 w
 -- geometry_msgs/PoseStamped
 
 std_msgs/Header header
@@ -80,9 +74,7 @@ geometry_msgs/Point point
   					float64 y
   					float64 z
 
-6) ** Rate :
-		
-7)  Air Pressure, Motor Speeds, Sonar Values, Arbitrary Sensors : 
+6) Rate, Air Pressure, Motor Speeds, Sonar Values, Arbitrary Sensors : 
 			- sensor_msgs/sensor_device
 				
 				std_msgs/Header header
@@ -92,14 +84,10 @@ geometry_msgs/Point point
 				float64 sensor_device1
 				float64 variance
 
-ROS -> copter :
-
+ROS -> copter 
 1) Position : 
-
  			geometry_msgs/Pose
-
 2) velocity :
-	
 			geometry_msgs/Twist
 				geometry_msgs/Vector3 linear
 				  float64 x
@@ -109,27 +97,21 @@ ROS -> copter :
 				  float64 x
 				  float64 y
  				  float64 z
-
-3) Trajectory  (Waypoints (position))
-
-		- target point
-	
+3) Trajectory  (Waypoints (position)) ***
+		- target poin
 	 	- direction : roll, pitch and yaw (with respect to a point)
- 			
- 			geometry_msgs/Quaternion
- 			geometry_msgs/QuaternionStamped
-
-
+ 
+ 			- geometry_msgs/Quaternion
+ 			- geometry_msgs/QuaternionStamped
 4) leds (8bit)
-			std_msgs/Byte
+			- std_msgs/Byte
 					byte data
-
-			std_msgs/ByteMultiArray
-				    std_msgs/MultiArrayDimension[] dim
+			- std_msgs/ByteMultiArray
+		        - std_msgs/MultiArrayDimension[] dim
     				string label
     				uint32 size
     				uint32 stride
-  					uint32 data_offset
-					byte[] data
+  				uint32 data_offset
+				byte[] data
 
 
