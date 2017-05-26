@@ -58,13 +58,14 @@ geometry_msgs/Point point
 3) Altitude
 		
 4) Attitude :            geometry_msgs/Quaternion quaternion
+
   				float64 x
   				float64 y
   				float64 z
   				float64 w
 
 5) acceleration:
-			- geometry_msgs/Accel
+			### geometry_msgs/Accel
 
 				geometry_msgs/Vector3 linear
   					float64 x
@@ -76,7 +77,7 @@ geometry_msgs/Point point
   					float64 z
 
 6) Rate, Air Pressure, Motor Speeds, Sonar Values, Arbitrary Sensors : 
-			- sensor_msgs/sensor_device
+			 sensor_msgs/sensor_device
 				
 				std_msgs/Header header
   					uint32 seq
@@ -90,6 +91,7 @@ ROS -> copter
  			geometry_msgs/Pose
 2) velocity :
 			geometry_msgs/Twist
+
 				geometry_msgs/Vector3 linear
 				  float64 x
   				  float64 y
@@ -98,17 +100,22 @@ ROS -> copter
 				  float64 x
 				  float64 y
  				  float64 z
-3) Trajectory  (Waypoints (position)) ***
+3) Trajectory  (Waypoints (position)) 
+
 		- target poin
 	 	- direction : roll, pitch and yaw (with respect to a point)
  
- 			- geometry_msgs/Quaternion
- 			- geometry_msgs/QuaternionStamped
+ 			 geometry_msgs/Quaternion
+ 			 geometry_msgs/QuaternionStamped
 4) leds (8bit)
-			- std_msgs/Byte
+
+			 std_msgs/Byte
+
 					byte data
-			- std_msgs/ByteMultiArray
-		        - std_msgs/MultiArrayDimension[] dim
+			
+                          std_msgs/ByteMultiArray
+
+		          std_msgs/MultiArrayDimension[] dim
     				string label
     				uint32 size
     				uint32 stride
