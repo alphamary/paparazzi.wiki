@@ -1,7 +1,7 @@
 ## Message type
 
 
-topic - /copters/<copter_id>/<name>
+topic - /copters/<copter_id>/name
 
 1) /copters/1/velocity - geometry_msgs/Twist
 
