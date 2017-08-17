@@ -1,6 +1,4 @@
-##########################
 Low Level Direct coding
-##########################
 Data logger :
 
 to record data into an SD card (onboard)
@@ -24,8 +22,7 @@ to transmit data from paparazzi through UART
 	 -paparazzi/conf/modules/logger_uart.xml  				  to configure the logger_uart
 
 
-#################################
 Integrate with paparazzi system
-#################################
+
 - dl_protocol.h            by using its functions and same signature     
 - paparazzi/sw/airborne/subsystems/datalink/pprzlog_transport.c   to transport loggers
