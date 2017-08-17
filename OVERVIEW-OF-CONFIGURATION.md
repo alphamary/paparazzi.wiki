@@ -3,6 +3,7 @@ Data logger :
 
 to record data into an SD card (onboard)
 	Paparazzi "PPRZ" standard message for direct serial connection
+
 		PPRZ-message: ABCxxxxxxxDE
 		    A PPRZ_STX (0x99)
 		    B LENGTH (A->E)
@@ -13,6 +14,7 @@ to record data into an SD card (onboard)
 		      . DATA (messages.xml)
 		    D PPRZ_CHECKSUM_A (sum[B->C])
 		    E PPRZ_CHECKSUM_B (sum[ck_a])
+
 paparazzi/sw/airborne/modules/loggers/sdlogger_spi_direct.c
 
 
