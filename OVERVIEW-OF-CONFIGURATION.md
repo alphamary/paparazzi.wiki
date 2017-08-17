@@ -19,12 +19,16 @@ paparazzi/sw/airborne/modules/loggers/sdlogger_spi_direct.c
 
 
 to transmit data from paparazzi through UART
+
 	 -paparazzi/sw/airborne/modules/loggers/logger_uart.c     this code have imported library imu.c and uart.c to get needed data and to transmit byte wise.
+
 	 -paparazzi/sw/airborne/modules/loggers/logger_uart.h
+
 	 -paparazzi/conf/modules/logger_uart.xml  				  to configure the logger_uart
 
 
 Integrate with paparazzi system
 
-- dl_protocol.h            by using its functions and same signature     
+- dl_protocol.h            by using its functions and same signature  
+   
 - paparazzi/sw/airborne/subsystems/datalink/pprzlog_transport.c   to transport loggers
