@@ -38,9 +38,9 @@ Integrate with paparazzi system
 
 ## Serial Communication Using UART:
 
-Pin 4 = GND
-Pin 3 = Rx
-Pin 2 = Tx
+Pin 4 = GND   
+Pin 3 = Rx    
+Pin 2 = Tx    
 Pin 1 = Vcc
 
 -Odroid C0 and Lisa mx 2.1 are 3.3 V compatible for serial communication.  
