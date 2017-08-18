@@ -32,3 +32,17 @@ Integrate with paparazzi system
 - dl_protocol.h            by using its functions and same signature  
    
 - paparazzi/sw/airborne/subsystems/datalink/pprzlog_transport.c   to transport loggers
+
+
+
+
+# Serial Communication Using UART:
+
+Pin 4 = GND
+Pin 3 = Rx
+Pin 2 = Tx
+Pin 1 = Vcc
+
+-Odroid C0 and Lisa mx 2.1 are 3.3 V compatible for serial communication.
+-Odroid C0 consist of 40 GPIO pins.
+-In order to establish a serial communication, Tx and Rx pin of both devices must be twisted. 
