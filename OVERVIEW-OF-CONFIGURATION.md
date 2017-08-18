@@ -1,4 +1,4 @@
-Low Level Direct coding
+# Low Level Direct coding
 Data logger :
 
 to record data into an SD card (onboard)
@@ -36,13 +36,13 @@ Integrate with paparazzi system
 
 
 
-# Serial Communication Using UART:
+## Serial Communication Using UART:
 
 Pin 4 = GND
 Pin 3 = Rx
 Pin 2 = Tx
 Pin 1 = Vcc
 
--Odroid C0 and Lisa mx 2.1 are 3.3 V compatible for serial communication.
--Odroid C0 consist of 40 GPIO pins.
+-Odroid C0 and Lisa mx 2.1 are 3.3 V compatible for serial communication.  
+-Odroid C0 consist of 40 GPIO pins.    
 -In order to establish a serial communication, Tx and Rx pin of both devices must be twisted. 
