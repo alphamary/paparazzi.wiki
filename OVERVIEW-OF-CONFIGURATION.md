@@ -1,4 +1,3 @@
-Low Level Direct coding
 
 Data logger :
 
@@ -27,8 +26,6 @@ to transmit data from paparazzi through UART
 
 	 -paparazzi/conf/modules/logger_uart.xml  				  to configure the logger_uart
 
-
-Integrate with paparazzi system
 
 - dl_protocol.h            by using its functions and same signature  
    
